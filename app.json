@@ -8,9 +8,11 @@
     "scheme": "pumpandcode",
     "userInterfaceStyle": "automatic",
     "ios": {
+      "bundleIdentifier": "com.schrabauke.pumpandcode",
       "icon": "./assets/expo.icon"
     },
     "android": {
+      "package": "com.schrabauke.pumpandcode",
       "permissions": [
         "android.permission.USE_EXACT_ALARM",
         "android.permission.SCHEDULE_EXACT_ALARM"
@@ -53,7 +55,9 @@
             "./assets/sounds/finish.wav"
           ]
         }
-      ]
+      ],
+      "expo-asset",
+      "expo-status-bar"
     ],
     "experiments": {
       "typedRoutes": true,
